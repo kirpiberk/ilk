@@ -1,6 +1,4 @@
-# sa
-
-inş olcan aq
+# palmiyeyi yaktım
 
 
 
